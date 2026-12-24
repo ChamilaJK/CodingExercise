@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "func: start",
+      "type": "shell",
+      "command": "func",
+      "args": [
+        "start",
+        "--port",
+        "7072"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/FunctionApp"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "func",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Azure Functions Core Tools",
+          "endsPattern": "Functions:"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}
